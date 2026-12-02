@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-02T13:57:50.868Z",
-  "total": 113,
+  "updatedAt": "2026-12-02T19:49:57.188Z",
+  "total": 114,
   "items": [
+    {
+      "id": "03122429-1e2a-4db5-884d-232b94b35e69",
+      "title": "Push ⚡️",
+      "date": "2026-12-02T14:17:34.000Z",
+      "minutes": 52,
+      "exercises": [
+        "Incline Chest Press (Machine Plates)",
+        "Chest Fly (Machine)",
+        "Shoulder Press (Dumbbell)",
+        "Lateral Raise (Dumbbell)",
+        "Triceps Extension (Dumbbell)",
+        "Triceps Rope Pushdown"
+      ],
+      "sets": 18,
+      "volumeKg": 2185
+    },
     {
       "id": "75de52d2-0c07-4c5a-8af9-0a38ac8b0860",
       "title": "Glutes, Hams & Core 🍑",
@@ -309,22 +325,6 @@
       ],
       "sets": 24,
       "volumeKg": 3578
-    },
-    {
-      "id": "94e9b8da-8390-4e19-8696-34b7e2264801",
-      "title": "Lower Body & Core 🏋🏾‍♀️",
-      "date": "2026-09-26T12:01:29.000Z",
-      "minutes": 113,
-      "exercises": [
-        "Leg Press (Machine)",
-        "Leg Extension (Machine Plates)",
-        "Lunge (Dumbbell)",
-        "Romanian Deadlift (Dumbbell)",
-        "Decline Crunch",
-        "Leg Raise Parallel Bars"
-      ],
-      "sets": 24,
-      "volumeKg": 4498
     }
   ]
 }
