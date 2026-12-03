@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-03T13:58:08.150Z",
-  "total": 114,
+  "updatedAt": "2026-12-03T19:47:47.520Z",
+  "total": 115,
   "items": [
+    {
+      "id": "34b880f5-8982-4015-aa47-b2bf29c09fb1",
+      "title": "Pull 💪🏾",
+      "date": "2026-12-03T14:04:21.000Z",
+      "minutes": 66,
+      "exercises": [
+        "Standard Lat Pulldown (Cable)",
+        "Seated Cable Row - Bar Wide Grip",
+        "Rope Straight Arm Pulldown",
+        "Rear Delt Reverse Fly (Machine)",
+        "Preacher Curl (Dumbbell)",
+        "Hammer Curl (Dumbbell)"
+      ],
+      "sets": 18,
+      "volumeKg": 2855
+    },
     {
       "id": "03122429-1e2a-4db5-884d-232b94b35e69",
       "title": "Push ⚡️",
@@ -307,24 +323,6 @@
       ],
       "sets": 15,
       "volumeKg": 0
-    },
-    {
-      "id": "e7a44082-f0d8-41ef-8493-8c4a1cf2cdd9",
-      "title": "Full Body ⭐️",
-      "date": "2026-09-29T13:50:36.000Z",
-      "minutes": 89,
-      "exercises": [
-        "Goblet Squat",
-        "Iso-Lateral Bench Press (Machine Plates)",
-        "Lat Pulldown (Cable)",
-        "Shoulder Press (Dumbbell)",
-        "Rotation Curl (Dumbbell)",
-        "Lying Leg Curl (Machine)",
-        "Triceps Rope Pushdown",
-        "Leg Raise Parallel Bars"
-      ],
-      "sets": 24,
-      "volumeKg": 3578
     }
   ]
 }
