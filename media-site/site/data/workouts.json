@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-04T13:10:58.510Z",
-  "total": 115,
+  "updatedAt": "2026-12-04T18:57:55.824Z",
+  "total": 116,
   "items": [
+    {
+      "id": "274dfb06-6ebf-4f3b-8547-02620efaa8a1",
+      "title": "Quads & Core 🏋🏾‍♀️",
+      "date": "2026-12-04T14:27:09.000Z",
+      "minutes": 76,
+      "exercises": [
+        "Leg Extension (Machine Plates)",
+        "Leg Press (Machine)",
+        "Squat (Machine)",
+        "Seated Calf Raise",
+        "Decline Crunch",
+        "Leg Raise Parallel Bars"
+      ],
+      "sets": 18,
+      "volumeKg": 4380
+    },
     {
       "id": "34b880f5-8982-4015-aa47-b2bf29c09fb1",
       "title": "Pull 💪🏾",
@@ -48,8 +64,8 @@
         "Decline Crunch",
         "Leg Raise Parallel Bars"
       ],
-      "sets": 20,
-      "volumeKg": 2760
+      "sets": 21,
+      "volumeKg": 3060
     },
     {
       "id": "59194b36-5483-4832-9759-c93f7b386220",
@@ -308,21 +324,6 @@
       ],
       "sets": 24,
       "volumeKg": 4685
-    },
-    {
-      "id": "2e24b68a-70c6-4f7b-86c4-f05d539455f2",
-      "title": "Travel Workout 🏝️",
-      "date": "2026-10-02T13:16:38.000Z",
-      "minutes": 21,
-      "exercises": [
-        "Squat (Bodyweight)",
-        "Kneeling Push Up",
-        "Bench Dip",
-        "Dead Bug",
-        "Glute Bridge"
-      ],
-      "sets": 15,
-      "volumeKg": 0
     }
   ]
 }
