@@ -1,7 +1,24 @@
 {
-  "updatedAt": "2026-12-08T13:07:58.008Z",
-  "total": 116,
+  "updatedAt": "2026-12-08T18:54:15.949Z",
+  "total": 117,
   "items": [
+    {
+      "id": "87417434-bada-4b5e-a543-25aab2716a1a",
+      "title": "Upper Body 💪🏾",
+      "date": "2026-12-08T14:18:24.000Z",
+      "minutes": 64,
+      "exercises": [
+        "Lat Pulldown (Cable)",
+        "Seated Cable Row - Bar Wide Grip",
+        "Iso-Lateral Bench Press (Machine Plates)",
+        "Chest Fly (Machine)",
+        "Lateral Raise (Dumbbell)",
+        "Triceps Rope Pushdown",
+        "Rotation Curl (Dumbbell)"
+      ],
+      "sets": 21,
+      "volumeKg": 3200
+    },
     {
       "id": "274dfb06-6ebf-4f3b-8547-02620efaa8a1",
       "title": "Quads & Core 🏋🏾‍♀️",
@@ -308,22 +325,6 @@
       ],
       "sets": 24,
       "volumeKg": 2980
-    },
-    {
-      "id": "ae259d09-d00d-4582-baae-854a57a4aac6",
-      "title": "Glutes, Hams & Core 🍑",
-      "date": "2026-10-05T13:21:48.000Z",
-      "minutes": 84,
-      "exercises": [
-        "Lying Leg Curl (Machine)",
-        "Leg Press (Machine)",
-        "Hip Thrust (Machine Plates)",
-        "Romanian Deadlift (Dumbbell)",
-        "Leg Raise Parallel Bars",
-        "Decline Crunch"
-      ],
-      "sets": 24,
-      "volumeKg": 4685
     }
   ]
 }
