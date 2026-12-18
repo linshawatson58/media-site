@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-18T12:08:19.268Z",
+  "updatedAt": "2026-12-18T21:40:27.791Z",
   "user": "meen_achar",
   "items": [
+    {
+      "id": "letterboxd-watch-1637845788",
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "rating": null,
+      "watched": "2026-12-19",
+      "rewatch": false,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+      "review": "",
+      "url": "https://letterboxd.com/meen_achar/film/dune-part-three/"
+    },
     {
       "id": "letterboxd-watch-1616516665",
       "title": "Mayan - Chapter 1",
