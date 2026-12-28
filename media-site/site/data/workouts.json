@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-28T05:09:32.986Z",
-  "total": 117,
+  "updatedAt": "2026-12-28T15:47:19.904Z",
+  "total": 118,
   "items": [
+    {
+      "id": "2ad5bf80-b688-40d7-8a86-feb8f9d0287d",
+      "title": "Full Body ⭐️",
+      "date": "2026-12-28T12:38:42.000Z",
+      "minutes": 86,
+      "exercises": [
+        "Lying Leg Curl (Machine)",
+        "Shoulder Press (Dumbbell)",
+        "Incline Chest Press (Machine Plates)",
+        "Standard Lat Pulldown (Cable)",
+        "Rotation Curl (Dumbbell)",
+        "Triceps Rope Pushdown",
+        "Goblet Squat",
+        "Leg Raise Parallel Bars"
+      ],
+      "sets": 24,
+      "volumeKg": 3718
+    },
     {
       "id": "87417434-bada-4b5e-a543-25aab2716a1a",
       "title": "Upper Body 💪🏾",
@@ -309,22 +327,6 @@
       ],
       "sets": 24,
       "volumeKg": 3368
-    },
-    {
-      "id": "d00e67ad-71eb-43d3-a114-29bf2a03d470",
-      "title": "Push ⚡️",
-      "date": "2026-10-06T13:39:37.000Z",
-      "minutes": 76,
-      "exercises": [
-        "Standing Chest Press (Machine Plates)",
-        "Incline Chest Press (Machine Plates)",
-        "Shoulder Press (Dumbbell)",
-        "Lateral Raise (Dumbbell)",
-        "Triceps Extension (Dumbbell)",
-        "Triceps Rope Pushdown"
-      ],
-      "sets": 24,
-      "volumeKg": 2980
     }
   ]
 }
