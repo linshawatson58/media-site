@@ -1,7 +1,24 @@
 {
-  "updatedAt": "2026-12-29T14:40:42.928Z",
-  "total": 118,
+  "updatedAt": "2026-12-29T23:12:00.464Z",
+  "total": 119,
   "items": [
+    {
+      "id": "96795aca-8c4b-4545-9ddc-c4ebacbb3530",
+      "title": "Push ⚡️",
+      "date": "2026-12-29T14:01:10.000Z",
+      "minutes": 73,
+      "exercises": [
+        "Overhead Press (Dumbbell)",
+        "Standing Chest Press (Machine Plates)",
+        "Lateral Raise (Dumbbell)",
+        "Iso-Lateral Bench Press (Machine Plates)",
+        "Seated Chest Flys (Cable)",
+        "Cross Cable Tricep Extension",
+        "Triceps Rope Pushdown"
+      ],
+      "sets": 21,
+      "volumeKg": 2535
+    },
     {
       "id": "2ad5bf80-b688-40d7-8a86-feb8f9d0287d",
       "title": "Full Body ⭐️",
@@ -311,22 +328,6 @@
       ],
       "sets": 24,
       "volumeKg": 3283
-    },
-    {
-      "id": "1e109747-d450-4897-be2d-bf13c4ee5617",
-      "title": "Pull 💪🏾",
-      "date": "2026-10-08T13:48:19.000Z",
-      "minutes": 82,
-      "exercises": [
-        "Lat Pulldown (Cable)",
-        "Seated Cable Row - Bar Wide Grip",
-        "Iso-Lateral Row (Machine Plates)",
-        "Rope Straight Arm Pulldown",
-        "Preacher Curl (Dumbbell)",
-        "Rotation Curl (Dumbbell)"
-      ],
-      "sets": 24,
-      "volumeKg": 3368
     }
   ]
 }
